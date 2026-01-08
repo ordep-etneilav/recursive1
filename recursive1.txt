@@ -1,4 +1,3 @@
 #This is about reset HEAD
 So let´s see how it works. 
 We are going to try to move this file onto the staging area and then revert the changes. 
-Now we are going to do some more changes, to see if something happens, when we checkout the file. 
